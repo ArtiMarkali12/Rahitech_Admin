@@ -1,0 +1,142 @@
+.newBatchContainer {
+  padding: 20px;
+}
+
+.newBatchHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.addBatchBtn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.addBatchBtn:hover {
+  background-color: #1d4ed8;
+}
+
+.batchList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.batchCard {
+  display: flex;
+  gap: 20px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.batchImage {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.batchInfo {
+  flex: 1;
+}
+
+.batchDomain {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.batchSub {
+  font-size: 14px;
+  color: #475569;
+}
+
+.batchDesc {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.batchDateTime {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.batchLink {
+  font-size: 13px;
+  color: #2563eb;
+  text-decoration: underline;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.batchBtnRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.editBtn {
+  padding: 6px 12px;
+  background-color: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.editBtn:hover {
+  background-color: #15803d;
+}
+
+.deleteBtn {
+  padding: 6px 12px;
+  background-color: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.deleteBtn:hover {
+  background-color: #b91c1c;
+}
+
+/* Modal */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  width: 500px;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  position: relative;
+}
+
+.closeModal {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}

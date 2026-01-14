@@ -1,0 +1,116 @@
+.applied-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.applied-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.applied-table th,
+.applied-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+}
+
+.applied-table th {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.applied-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Buttons */
+.btn-delete {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-view {
+  background: #198754;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-view:hover {
+  background: #157347;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: #fff;
+  width: 500px;
+  padding: 25px;
+  border-radius: 10px;
+  animation: fadeIn 0.3s ease;
+}
+
+.cover-text {
+  margin-top: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.btn-close {
+  margin-top: 20px;
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Search input */
+.search-input {
+  width: 250px;
+  padding: 8px 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
