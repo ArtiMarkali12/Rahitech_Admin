@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./TextReviews.css";
 
-const API = `${import.meta.env.VITE_API_BASE_URL}/api/text-reviews`;
+const API = `${import.meta.env.VITE_API_BASE_URL}/api/text-reviews/admin`;
 
 export default function TextReviews() {
   const [reviews, setReviews] = useState([]);
@@ -51,9 +51,7 @@ export default function TextReviews() {
       {reviews.map((r) => (
         <div key={r._id} className="review-card">
           {/* Avatar */}
-          <div className="avatar">
-            {r.name.charAt(0).toUpperCase()}
-          </div>
+          <div className="avatar">{r.name.charAt(0).toUpperCase()}</div>
 
           <div className="review-body">
             <div className="review-header">
@@ -69,10 +67,7 @@ export default function TextReviews() {
 
             <p>{r.description}</p>
 
-            <button
-              className="btn-delete"
-              onClick={() => deleteReview(r._id)}
-            >
+            <button className="btn-delete" onClick={() => deleteReview(r._id)}>
               Delete
             </button>
           </div>
