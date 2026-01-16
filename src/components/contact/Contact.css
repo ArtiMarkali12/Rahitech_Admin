@@ -158,92 +158,46 @@
 
 
 
-
+/* ================= MOBILE RESPONSIVE TABLE ================= */
 @media (max-width: 768px) {
-
-  .contact-admin-container {
-    padding: 12px;
-  }
-
-  .page-title {
-    font-size: 18px;
-    margin-bottom: 12px;
-  }
-
-  .contact-form {
-    grid-template-columns: 1fr;
-    padding: 14px;
-    gap: 10px;
-  }
-
-  .contact-form textarea {
-    grid-column: span 1;
-    height: 90px;
-  }
-
-  .save-btn {
-    grid-column: span 1;
-    padding: 10px;
-    font-size: 14px;
-  }
-
-  .form-message {
-    font-size: 13px;
-  }
-}
-
-
-
-@media (max-width: 768px) {
-
-  /* Container spacing */
-  .contact-admin-container {
-    padding: 12px;
-  }
-
-  /* ===== TABLE TO CARD VIEW ===== */
   .contact-table,
   .contact-table thead,
   .contact-table tbody,
   .contact-table th,
+  .contact-table td,
   .contact-table tr {
     display: block;
-    width: 100%;
   }
 
-  /* Hide table header row */
-  .contact-table thead {
-    display: none;
+  .contact-table thead tr {
+    display: none; /* hide table headings */
   }
 
-  /* Each row becomes a card */
   .contact-table tr {
-    background: #ffffff;
-    margin-bottom: 14px;
-    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
     border-radius: 10px;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    padding: 10px;
+    background: #fff;
   }
 
-  /* Table cells */
   .contact-table td {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 6px 0;
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
     border: none;
-    font-size: 14px;
+    border-bottom: 1px solid #eee;
   }
 
-  /* Heading text before value */
   .contact-table td::before {
+    position: absolute;
+    left: 10px;
+    width: calc(50% - 20px);
     font-weight: 600;
-    color: #475569;
-    margin-right: 10px;
-    flex-shrink: 0;
+    text-align: left;
   }
 
-  /* Manually map headings (order-based) */
+  /* Hardcoded headings using nth-child */
   .contact-table td:nth-child(1)::before { content: "Name"; }
   .contact-table td:nth-child(2)::before { content: "Email"; }
   .contact-table td:nth-child(3)::before { content: "Phones"; }
@@ -251,17 +205,7 @@
   .contact-table td:nth-child(5)::before { content: "Address"; }
   .contact-table td:nth-child(6)::before { content: "Actions"; }
 
-  /* Action buttons */
   .contact-table td:last-child {
-    justify-content: flex-end;
-    gap: 8px;
-    margin-top: 6px;
-  }
-
-  .edit-btn,
-  .delete-btn {
-    padding: 6px 12px;
-    font-size: 13px;
+    border-bottom: 0;
   }
 }
-

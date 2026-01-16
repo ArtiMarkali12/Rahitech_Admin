@@ -117,81 +117,60 @@
 
 
 
-
 /* ================= MOBILE RESPONSIVE TABLE ================= */
 @media (max-width: 768px) {
-  .applied-container {
-    padding: 15px;
-  }
-
-  .search-input {
-    width: 100%;
-  }
-
-  .applied-table {
-    border: none;
-    box-shadow: none;
-    background: transparent;
-  }
-
-  .applied-table thead {
-    display: none; /* hide header row */
-  }
-
+  .applied-table,
+  .applied-table thead,
   .applied-table tbody,
-  .applied-table tr,
-  .applied-table td {
+  .applied-table th,
+  .applied-table td,
+  .applied-table tr {
     display: block;
-    width: 100%;
+  }
+
+  .applied-table thead tr {
+    display: none; /* hide table headings */
   }
 
   .applied-table tr {
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
     background: #fff;
-    margin-bottom: 16px;
-    border-radius: 12px;
-    padding: 12px;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
   }
 
   .applied-table td {
-    padding: 8px 10px;
-    font-size: 14px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #f1f1f1;
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border: none;
+    border-bottom: 1px solid #eee;
   }
 
-  .applied-table td:last-child {
-    border-bottom: none;
-  }
-
-  /* 🔹 HEADINGS USING data-label STYLE */
   .applied-table td::before {
-    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    width: calc(50% - 20px);
     font-weight: 600;
-    color: #0d6efd;
-    flex: 1;
     text-align: left;
   }
 
-  .applied-table td span,
-  .applied-table td a,
-  .applied-table td button {
-    flex: 1;
-    text-align: right;
+  /* Hardcoded headings using nth-child */
+  .applied-table td:nth-child(1)::before { content: "S.No"; }
+  .applied-table td:nth-child(2)::before { content: "Full Name"; }
+  .applied-table td:nth-child(3)::before { content: "Email"; }
+  .applied-table td:nth-child(4)::before { content: "Phone"; }
+  .applied-table td:nth-child(5)::before { content: "Country"; }
+  .applied-table td:nth-child(6)::before { content: "Cover Letter"; }
+  .applied-table td:nth-child(7)::before { content: "Resume"; }
+  .applied-table td:nth-child(8)::before { content: "Action"; }
+
+  .applied-table td:last-child {
+    border-bottom: 0;
   }
 
-  .btn-view,
-  .btn-delete {
-    padding: 6px 12px;
-    font-size: 13px;
-  }
-
-  /* Modal responsive */
-  .modal-box {
+  .search-input {
     width: 90%;
-    max-height: 80vh;
-    overflow-y: auto;
   }
 }
