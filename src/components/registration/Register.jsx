@@ -3,6 +3,8 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./Register.css";
 
+const API = import.meta.env.VITE_API_BASE_URL;
+
 const Register = () => {
   const navigate = useNavigate();
 
@@ -37,7 +39,7 @@ const Register = () => {
       };
 
       const res = await axios.post(
-        "http://localhost:5000/api/admin/register",
+       ` ${API}/api/admin/register`,
         payload
       );
 
