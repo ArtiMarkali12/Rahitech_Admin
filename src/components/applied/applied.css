@@ -114,3 +114,84 @@
   border: 1px solid #ccc;
   font-size: 14px;
 }
+
+
+
+
+/* ================= MOBILE RESPONSIVE TABLE ================= */
+@media (max-width: 768px) {
+  .applied-container {
+    padding: 15px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .applied-table {
+    border: none;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .applied-table thead {
+    display: none; /* hide header row */
+  }
+
+  .applied-table tbody,
+  .applied-table tr,
+  .applied-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .applied-table tr {
+    background: #fff;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  }
+
+  .applied-table td {
+    padding: 8px 10px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f1f1;
+  }
+
+  .applied-table td:last-child {
+    border-bottom: none;
+  }
+
+  /* 🔹 HEADINGS USING data-label STYLE */
+  .applied-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #0d6efd;
+    flex: 1;
+    text-align: left;
+  }
+
+  .applied-table td span,
+  .applied-table td a,
+  .applied-table td button {
+    flex: 1;
+    text-align: right;
+  }
+
+  .btn-view,
+  .btn-delete {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  /* Modal responsive */
+  .modal-box {
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+}

@@ -116,3 +116,89 @@
   border-radius: 6px;
   cursor: pointer;
 }
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .placement-container {
+    padding: 12px;
+  }
+
+  /* Header + button */
+  .placement-container h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .primary-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  /* ===== FORM ===== */
+  .placement-form {
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .placement-form input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+
+  /* ===== LIST ===== */
+  .placement-list {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* ===== CARD ===== */
+  .placement-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .placement-avatar {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 10px;
+  }
+
+  .placement-card h3 {
+    font-size: 15px;
+  }
+
+  .placement-card p {
+    font-size: 13px;
+  }
+
+  .placement-card span {
+    display: block;
+    margin-top: 6px;
+    font-size: 14px;
+  }
+
+  /* ===== ACTIONS ===== */
+  .card-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+  }
+}

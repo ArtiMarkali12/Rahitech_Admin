@@ -57,3 +57,42 @@
     width: 100%;
   }
 }
+
+
+
+@media (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  /* 🔥 IMPORTANT */
+  .content-wrapper {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+
+  .page-content {
+    margin-top: 60px;
+    padding: 16px;
+  }
+
+  /* sidebar should NOT take space */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 240px;
+    transform: translateX(-100%);
+    z-index: 3000;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .navbar {
+    left: 0;
+    width: 100%;
+  }
+}

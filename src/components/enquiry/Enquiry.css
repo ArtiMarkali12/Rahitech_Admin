@@ -110,3 +110,59 @@ td {
   }
 }
 
+
+@media (max-width: 768px) {
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none; /* hide headings */
+  }
+
+  tr {
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+  }
+
+  td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  td::before {
+    position: absolute;
+    left: 10px;
+    width: calc(50% - 20px);
+    font-weight: 600;
+    text-align: left;
+  }
+
+  /* Hardcoded headings using nth-child */
+  td:nth-child(1)::before { content: "#"; }
+  td:nth-child(2)::before { content: "Name"; }
+  td:nth-child(3)::before { content: "Phone"; }
+  td:nth-child(4)::before { content: "Email"; }
+  td:nth-child(5)::before { content: "Course"; }
+  td:nth-child(6)::before { content: "Message"; }
+  td:nth-child(7)::before { content: "Action"; }
+  
+  td:last-child {
+    border-bottom: 0;
+  }
+
+  .search-input {
+    width: 90%;
+  }
+}

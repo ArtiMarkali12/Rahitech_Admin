@@ -156,3 +156,79 @@
     font-size: 1.4rem;
   }
 }
+
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 12px;
+    margin-top: 0;          /* 🔥 extra top gap remove */
+    min-height: auto;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 1.3rem;
+    margin-bottom: 4px;
+  }
+
+  .page-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .stat-card {
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .stat-card h3 {
+    font-size: 0.8rem;
+  }
+
+  .stat-card .stat-value {
+    font-size: 1.3rem;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .chart-card {
+    padding: 14px;
+    overflow-x: auto; /* 🔥 small screens fix */
+  }
+
+  .chart-card h2 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .recent-activity {
+    padding: 14px;
+  }
+
+  .recent-activity h2 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .recent-activity li {
+    font-size: 0.9rem;
+    padding: 6px 0;
+  }
+}
+

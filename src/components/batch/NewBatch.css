@@ -140,3 +140,81 @@
   font-size: 18px;
   cursor: pointer;
 }
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .newBatchContainer {
+    padding: 12px;
+  }
+
+  .newBatchHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .newBatchHeader h2 {
+    font-size: 1.3rem;
+  }
+
+  .addBatchBtn {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  /* Batch Card */
+  .batchCard {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .batchImage {
+    width: 100%;
+    height: 180px;
+  }
+
+  .batchInfo {
+    width: 100%;
+  }
+
+  .batchSub {
+    font-size: 15px;
+  }
+
+  .batchDesc {
+    font-size: 14px;
+  }
+
+  .batchDateTime {
+    font-size: 13px;
+  }
+
+  .batchBtnRow {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .editBtn,
+  .deleteBtn {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  /* Modal */
+  .modalContent {
+    width: 95%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 16px;
+  }
+
+  .closeModal {
+    font-size: 22px;
+  }
+}

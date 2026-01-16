@@ -61,7 +61,6 @@ function Applied() {
     return <p className="error">Unauthorized – Please login</p>;
   }
 
-  // 🔍 Search filter
   const filteredApplications = applications.filter((app) =>
     app.fullName?.toLowerCase().includes(search.toLowerCase())
   );
@@ -70,7 +69,7 @@ function Applied() {
     <div className="applied-container">
       <h2 className="page-title">Applied Candidates</h2>
 
-      {/* 🔍 Search */}
+      {/* Search */}
       <input
         type="text"
         placeholder="Search by name..."
@@ -106,14 +105,13 @@ function Applied() {
             ) : (
               filteredApplications.map((app, index) => (
                 <tr key={app._id}>
-                  <td>{index + 1}</td>
-                  <td>{app.fullName}</td>
-                  <td>{app.email}</td>
-                  <td>{app.phone}</td>
-                  <td>{app.country || "—"}</td>
+                  <td data-label="S.No">{index + 1}</td>
+                  <td data-label="Full Name">{app.fullName}</td>
+                  <td data-label="Email">{app.email}</td>
+                  <td data-label="Phone">{app.phone}</td>
+                  <td data-label="Country">{app.country || "—"}</td>
 
-                  {/* Cover Letter */}
-                  <td>
+                  <td data-label="Cover Letter">
                     {app.coverLetter ? (
                       <button
                         className="btn-view"
@@ -126,8 +124,7 @@ function Applied() {
                     )}
                   </td>
 
-                  {/* ✅ RESUME PDF VIEW */}
-                  <td>
+                  <td data-label="Resume">
                     {app.resume ? (
                       <a
                         href={`${API}/resume/${app._id}`}
@@ -142,7 +139,7 @@ function Applied() {
                     )}
                   </td>
 
-                  <td>
+                  <td data-label="Action">
                     <button
                       className="btn-delete"
                       onClick={() => handleDelete(app._id)}
@@ -157,7 +154,7 @@ function Applied() {
         </table>
       )}
 
-      {/* 📝 Cover Letter Modal */}
+      {/* Cover Letter Modal */}
       {selectedCover && (
         <div className="modal-backdrop">
           <div className="modal-box">

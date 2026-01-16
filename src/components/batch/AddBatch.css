@@ -71,3 +71,50 @@
 .saveBtn:hover {
   background: rgb(24, 168, 24);
 }
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .addBatchContainer {
+    padding: 16px;
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .addBatchTitle {
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+  }
+
+  /* Form single column */
+  .addBatchForm {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .addBatchForm textarea {
+    grid-column: 1 / span 1;
+    height: 100px;
+  }
+
+  .batchBtnRow {
+    grid-column: 1 / span 1;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .cancelBtn,
+  .saveBtn {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .addBatchForm select,
+  .addBatchForm input,
+  .addBatchForm textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

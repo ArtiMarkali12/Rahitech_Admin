@@ -211,3 +211,99 @@
     height: 550px;
   }
 }
+
+
+
+
+@media (max-width: 768px) {
+  .blog-container {
+    padding: 12px;
+    margin-top: 0; /* sidebar gap avoid */
+  }
+
+  .blog-container h2 {
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .blog-form {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .blog-form input,
+  .blog-form textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .blog-form button {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .blog-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .blog-actions button {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+
+
+
+@media (max-width: 768px) {
+  .inline-popup {
+    width: 95%;
+    height: auto;
+    max-height: 90vh;
+    padding: 16px;
+    top: 50%;
+  }
+
+  .inline-popup h3 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+  }
+
+  .popup-form input,
+  .popup-form textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .popup-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .popup-buttons button {
+    width: 100%;
+  }
+}
