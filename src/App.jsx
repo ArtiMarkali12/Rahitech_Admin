@@ -27,6 +27,7 @@ import VideoReviews from "./components/reviews/VideoReviews";
 import TextReviews from "./components/reviews/TextReviews";
 
 
+
 function App() {
   return (
     <BrowserRouter>
@@ -55,6 +56,10 @@ function App() {
             <Route path="applied" element={<Applied />} />
             <Route path="video-reviews" element={<VideoReviews />} />
             <Route path="text-reviews" element={<TextReviews />} />
+
+
+
+           
            
 
           </Route>

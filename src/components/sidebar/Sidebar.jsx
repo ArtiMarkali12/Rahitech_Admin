@@ -206,6 +206,18 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
         }>
           <span className="icon">⭐</span> Text Reviews
         </NavLink>
+
+
+
+
+
+
+
+
+       
+
+
+
       </nav>
     </div>
   );
