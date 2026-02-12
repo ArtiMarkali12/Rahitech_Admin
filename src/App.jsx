@@ -25,7 +25,8 @@ import AddBatch from "./components/batch/AddBatch";
 import Applied from "./components/applied/Applied";
 import VideoReviews from "./components/reviews/VideoReviews";
 import TextReviews from "./components/reviews/TextReviews";
-
+import events from "./components/events/Event"
+import Event from "./components/events/Event";
 
 
 function App() {
@@ -56,6 +57,7 @@ function App() {
             <Route path="applied" element={<Applied />} />
             <Route path="video-reviews" element={<VideoReviews />} />
             <Route path="text-reviews" element={<TextReviews />} />
+            <Route path="events" element={<Event/>} />
 
 
 

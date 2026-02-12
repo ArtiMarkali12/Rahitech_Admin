@@ -5,6 +5,8 @@ const API = `${import.meta.env.VITE_API_BASE_URL}/api/text-reviews/admin`;
 
 export default function TextReviews() {
   const [reviews, setReviews] = useState([]);
+  const [loading, setLoading] = useState(true);
+
   const token = localStorage.getItem("token");
 
   useEffect(() => {
@@ -20,59 +22,74 @@ export default function TextReviews() {
         },
       });
 
+      if (!res.ok) throw new Error("Failed to fetch reviews");
+
       const result = await res.json();
       setReviews(result.data || []);
-    } catch {
-      alert("Failed to load reviews");
+    } catch (err) {
+      alert(err.message);
+    } finally {
+      setLoading(false);
     }
   };
 
   const deleteReview = async (id) => {
     if (!window.confirm("Delete this review?")) return;
 
-    await fetch(`${API}/${id}`, {
-      method: "DELETE",
-      headers: {
-        Authorization: `Bearer ${token}`,
-      },
-    });
+    try {
+      const res = await fetch(`${API}/${id}`, {
+        method: "DELETE",
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
 
-    fetchReviews();
+      if (!res.ok) throw new Error("Delete failed");
+
+      fetchReviews();
+    } catch (err) {
+      alert(err.message);
+    }
   };
 
   if (!token) {
-    return <p className="error">Unauthorized</p>;
+    return <p className="error">Unauthorized – Please login</p>;
   }
 
   return (
-    <div className="reviews-page">
-      <h2>Student Reviews</h2>
+    <div className="text-reviews">
+      <h2>Text Reviews</h2>
 
-      {reviews.map((r) => (
-        <div key={r._id} className="review-card">
-          {/* Avatar */}
-          <div className="avatar">{r.name.charAt(0).toUpperCase()}</div>
+      {loading ? (
+        <p>Loading...</p>
+      ) : reviews.length === 0 ? (
+        <p>No text reviews available.</p>
+      ) : (
+        <div className="review-list">
+          {reviews.map((review) => (
+            <div key={review._id} className="review-card">
+              <div className="review-header">
+                <h4>{review.name}</h4>
+                <span className="rating">⭐ {review.rating}</span>
+              </div>
 
-          <div className="review-body">
-            <div className="review-header">
-              <h4>{r.name}</h4>
-              <span className="date">{r.date}</span>
+              <p className="review-text">{review.description}</p>
+
+              <div className="review-footer">
+                <span>{review.domain}</span>
+                <span>{review.date}</span>
+              </div>
+
+              <button
+                className="btn-delete"
+                onClick={() => deleteReview(review._id)}
+              >
+                Delete
+              </button>
             </div>
-
-            {/* ⭐ Stars */}
-            <div className="stars">
-              {"★".repeat(r.rating)}
-              {"☆".repeat(5 - r.rating)}
-            </div>
-
-            <p>{r.description}</p>
-
-            <button className="btn-delete" onClick={() => deleteReview(r._id)}>
-              Delete
-            </button>
-          </div>
+          ))}
         </div>
-      ))}
+      )}
     </div>
   );
 }

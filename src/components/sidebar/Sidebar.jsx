@@ -210,6 +210,15 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
 
 
 
+        <NavLink to="/admin/events" className={({ isActive }) =>
+          isActive ? "sidebar-link active" : "sidebar-link"
+        }>
+          <span className="icon">⭐</span> Events
+        </NavLink>
+
+
+
+
 
 
 

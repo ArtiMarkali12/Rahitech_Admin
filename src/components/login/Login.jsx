@@ -44,10 +44,10 @@ const Login = () => {
     } catch (error) {
       console.error("LOGIN ERROR 👉", error);
 
-      alert(
-        error.response?.data?.message ||
-          "Technical error occurred. Please try again."
-      );
+      // alert(
+      //   error.response?.data?.message ||
+      //     "Technical error occurred. Please try again."
+      // );
     } finally {
       setLoading(false);
     }
@@ -74,10 +74,10 @@ const Login = () => {
 
       alert(res.data.message);
     } catch (error) {
-      alert(
-        error.response?.data?.message ||
-          "Failed to process forgot password request"
-      );
+      // alert(
+      //   error.response?.data?.message ||
+      //     "Failed to process forgot password request"
+      // );
     }
   };
 
